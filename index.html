@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>JSON ↔ YAML Converter</title>
+    <!-- js-yaml -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
+    <!-- CodeMirror 5 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.17/codemirror.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.17/theme/material-darker.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.17/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.17/mode/javascript/javascript.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.17/mode/yaml/yaml.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.17/addon/edit/matchbrackets.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.17/addon/edit/closebrackets.min.js"></script>
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="toolbar">
+        <h1>JSON ↔ YAML</h1>
+        <button id="btn-j2y" onclick="convert('json2yaml')">JSON → YAML</button>
+        <button id="btn-y2j" onclick="convert('yaml2json')">YAML → JSON</button>
+        <span id="error"></span>
+    </div>
+    <div id="panes">
+        <div class="pane">
+            <div class="pane-label">Input</div>
+            <div class="cm-wrap" id="input-wrap"></div>
+        </div>
+        <div class="pane">
+            <div class="pane-label">Output</div>
+            <div class="cm-wrap" id="output-wrap"></div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
